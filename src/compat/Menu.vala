@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: LGPL-2.1-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop Project
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop Project
  */
 
 // Context menus, described as items and shown as a GTK popover menu built from them when they open

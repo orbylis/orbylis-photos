@@ -20,7 +20,7 @@
 
 public class ChessEffectDescriptor : Transitions.Descriptor {
     public override unowned string get_id () {
-        return "com.oculusdesktop.photos.transitions.chess";
+        return "org.orbylis.photos.transitions.chess";
     }
 
     public override unowned string get_name () {

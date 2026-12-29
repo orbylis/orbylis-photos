@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: LGPL-2.1-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop Project
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop Project
  */
 
 namespace FormatsTest {
@@ -51,7 +51,7 @@ namespace FormatsTest {
         }
     }
 
-    // Reading a WebP gave no image, and the import then aborted the app (oculus-desktop/os-image#29)
+    // Reading a WebP gave no image, and the import then aborted the app (orbylis/os-image#29)
     private static void test_reads_webp () {
         var file = Harness.data_file ("m.webp");
         assert_cmpint (detect (file).file_format, CompareOperator.EQ, PhotoFileFormat.WEBP);

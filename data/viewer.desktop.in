@@ -5,8 +5,8 @@ Type=Application
 Name=Photo Viewer
 Categories=Graphics;Viewer;Photography;GNOME;GTK;
 
-Icon=com.oculusdesktop.photos.viewer
-Exec=com.oculusdesktop.photos %U
+Icon=org.orbylis.photos.viewer
+Exec=org.orbylis.photos %U
 NoDisplay=true
 SingleMainWindow=false
 StartupNotify=true

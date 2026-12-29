@@ -46,7 +46,7 @@ public class Photos.Application : Gtk.Application {
 
     construct {
         weak Gtk.IconTheme default_theme = Gtk.IconTheme.get_for_display (Gdk.Display.get_default ());
-        default_theme.add_resource_path ("/com/oculusdesktop/photos/icons");
+        default_theme.add_resource_path ("/org/orbylis/photos/icons");
     }
 
     private Application (bool is_direct) {
@@ -56,14 +56,14 @@ public class Photos.Application : Gtk.Application {
             // here because this is processed elsewhere, and we don't need to handle
             // command lines from remote instances, since we don't care about them.
 
-            application_id = "com.oculusdesktop.photos-direct";
+            application_id = "org.orbylis.photos-direct";
             flags = GLib.ApplicationFlags.HANDLES_OPEN | GLib.ApplicationFlags.NON_UNIQUE;
         } else {
             // we've been invoked in library mode; set up for uniqueness and handling
             // of incoming command lines from remote instances (needed for getting
             // storage device and camera mounts).
 
-            application_id = "com.oculusdesktop.photos";
+            application_id = "org.orbylis.photos";
             flags = GLib.ApplicationFlags.HANDLES_OPEN | GLib.ApplicationFlags.HANDLES_COMMAND_LINE;
         }
 

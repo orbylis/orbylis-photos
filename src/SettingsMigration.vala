@@ -1,12 +1,12 @@
 /*
  * SPDX-License-Identifier: LGPL-2.1-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop Project
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop Project
  */
 
 // Photos kept its settings under elementary's schema names until version 27.0. This copies what the person had set.
 namespace SettingsMigration {
     private const string OLD_ROOT = "io.elementary.photos";
-    private const string NEW_ROOT = "com.oculusdesktop.photos";
+    private const string NEW_ROOT = "org.orbylis.photos";
     private const string[] CHILDREN = {
         "", ".preferences", ".preferences.ui", ".preferences.slideshow", ".preferences.window",
         ".preferences.files", ".crop-settings", ".video", ".printing"

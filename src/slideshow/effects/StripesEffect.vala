@@ -20,7 +20,7 @@
 
 public class StripesEffectDescriptor : Transitions.Descriptor {
     public override unowned string get_id () {
-        return "com.oculusdesktop.photos.transitions.stripes";
+        return "org.orbylis.photos.transitions.stripes";
     }
 
     public override unowned string get_name () {

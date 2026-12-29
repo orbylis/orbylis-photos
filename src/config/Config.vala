@@ -19,7 +19,7 @@
 
 // The app's settings schemas
 namespace Config {
-    public const string ROOT_SCHEMA_NAME = "com.oculusdesktop.photos";
+    public const string ROOT_SCHEMA_NAME = "org.orbylis.photos";
     public const string PREFS_SCHEMA_NAME = ROOT_SCHEMA_NAME + ".preferences";
     public const string UI_PREFS_SCHEMA_NAME = PREFS_SCHEMA_NAME + ".ui";
     public const string SLIDESHOW_PREFS_SCHEMA_NAME = PREFS_SCHEMA_NAME + ".slideshow";

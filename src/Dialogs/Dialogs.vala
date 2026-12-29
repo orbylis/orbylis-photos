@@ -640,7 +640,7 @@ public bool report_manifest (ImportManifest manifest, bool show_dest_id,
 }
 
 // Software's page for the decoders this Platform cannot include, which HEIF photos from most phones need
-private const string EXTRA_CODECS_URI = "appstream://com.oculusdesktop.ExtraCodecs";
+private const string EXTRA_CODECS_URI = "appstream://org.orbylis.ExtraCodecs";
 
 private void add_codecs_button (Gtk.Dialog dialog, ImportManifest manifest) {
     if (manifest.codec_missing.size > 0) {

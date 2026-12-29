@@ -1,24 +1,24 @@
 <schemalist>
 
-<schema id="com.oculusdesktop.photos" path="/com/oculusdesktop/photos/">
+<schema id="org.orbylis.photos" path="/org/orbylis/photos/">
     <key name="settings-migrated" type="b">
         <default>false</default>
         <summary>Whether settings were copied from io.elementary.photos</summary>
     </key>
 
-    <child name="preferences" schema="com.oculusdesktop.photos.preferences" />
-    <child name="video" schema="com.oculusdesktop.photos.video" />
-    <child name="printing" schema="com.oculusdesktop.photos.printing" />
+    <child name="preferences" schema="org.orbylis.photos.preferences" />
+    <child name="video" schema="org.orbylis.photos.video" />
+    <child name="printing" schema="org.orbylis.photos.printing" />
 </schema>
 
-<schema id="com.oculusdesktop.photos.preferences" path="/com/oculusdesktop/photos/preferences/">
-    <child name="ui" schema="com.oculusdesktop.photos.preferences.ui" />
-    <child name="slideshow" schema="com.oculusdesktop.photos.preferences.slideshow" />
-    <child name="window" schema="com.oculusdesktop.photos.preferences.window" />
-    <child name="files" schema="com.oculusdesktop.photos.preferences.files" />
+<schema id="org.orbylis.photos.preferences" path="/org/orbylis/photos/preferences/">
+    <child name="ui" schema="org.orbylis.photos.preferences.ui" />
+    <child name="slideshow" schema="org.orbylis.photos.preferences.slideshow" />
+    <child name="window" schema="org.orbylis.photos.preferences.window" />
+    <child name="files" schema="org.orbylis.photos.preferences.files" />
 </schema>
 
-<schema id="com.oculusdesktop.photos.preferences.ui" path="/com/oculusdesktop/photos/preferences/ui/">
+<schema id="org.orbylis.photos.preferences.ui" path="/org/orbylis/photos/preferences/ui/">
     <key name="display-sidebar" type="b">
         <default>true</default>
         <summary>display sidebar</summary>
@@ -128,7 +128,7 @@
     </key>
 </schema>
 
-<schema id="com.oculusdesktop.photos.preferences.slideshow" path="/com/oculusdesktop/photos/preferences/slideshow/">
+<schema id="org.orbylis.photos.preferences.slideshow" path="/org/orbylis/photos/preferences/slideshow/">
     <key name="delay" type="d">
         <default>3.0</default>
         <summary>delay</summary>
@@ -148,7 +148,7 @@
     </key>
 </schema>
 
-<schema id="com.oculusdesktop.photos.preferences.window" path="/com/oculusdesktop/photos/preferences/window/">
+<schema id="org.orbylis.photos.preferences.window" path="/org/orbylis/photos/preferences/window/">
     <key name="library-maximize" type="b">
         <default>false</default>
         <summary>maximize library window</summary>
@@ -186,7 +186,7 @@
     </key>
 </schema>
 
-<schema id="com.oculusdesktop.photos.preferences.files" path="/com/oculusdesktop/photos/preferences/files/">
+<schema id="org.orbylis.photos.preferences.files" path="/org/orbylis/photos/preferences/files/">
     <key name="import-dir" type="s">
         <default>""</default>
         <summary>import directory</summary>
@@ -218,7 +218,7 @@
     </key>
 </schema>
 
-<schema id="com.oculusdesktop.photos.crop-settings" path="/com/oculusdesktop/photos/crop-settings/">
+<schema id="org.orbylis.photos.crop-settings" path="/org/orbylis/photos/crop-settings/">
     <key name="last-crop-menu-choice" type="i">
         <default>1</default>
         <summary>Most-recently-used crop aspect ratio menu choice.</summary>
@@ -236,7 +236,7 @@
     </key>
 </schema>
 
-<schema id="com.oculusdesktop.photos.video" path="/com/oculusdesktop/photos/video/">
+<schema id="org.orbylis.photos.video" path="/org/orbylis/photos/video/">
     <key name="interpreter-state-cookie" type="i">
         <default>-1</default>
         <summary>interpreter state cookie</summary>
@@ -244,7 +244,7 @@
     </key>
 </schema>
 
-<schema id="com.oculusdesktop.photos.printing" path="/com/oculusdesktop/photos/printing/">
+<schema id="org.orbylis.photos.printing" path="/org/orbylis/photos/printing/">
     <key name="content-layout" type="i">
         <default>3</default>
         <summary>content layout mode</summary>

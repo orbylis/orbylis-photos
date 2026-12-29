@@ -20,7 +20,7 @@
 
 public class SquaresEffectDescriptor : Transitions.Descriptor {
     public override unowned string get_id () {
-        return "com.oculusdesktop.photos.transitions.squares";
+        return "org.orbylis.photos.transitions.squares";
     }
 
     public override unowned string get_name () {

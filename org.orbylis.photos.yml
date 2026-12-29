@@ -1,8 +1,8 @@
-app-id: com.oculusdesktop.photos
-runtime: com.oculusdesktop.Platform
+app-id: org.orbylis.photos
+runtime: org.orbylis.Platform
 runtime-version: '27.0'
-sdk: com.oculusdesktop.Sdk
-command: com.oculusdesktop.photos
+sdk: org.orbylis.Sdk
+command: org.orbylis.photos
 
 finish-args:
   - --filesystem=home
@@ -27,7 +27,7 @@ cleanup:
   - '*.la'
 
 modules:
-  # Every library comes from the Oculus Platform and SDK
+  # Every library comes from the Orbylis Platform and SDK
   - name: photos
     buildsystem: meson
     sources:

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
-  <gresource prefix="/com/oculusdesktop/photos">
+  <gresource prefix="/org/orbylis/photos">
     <file alias="application.css" compressed="true">application.css</file>
     <file alias="shotwell.ui" compressed="true" preprocess="xml-stripblanks">shotwell.ui</file>
   </gresource>

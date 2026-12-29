@@ -20,7 +20,7 @@
 
 public class CircleEffectDescriptor : Transitions.Descriptor {
     public override unowned string get_id () {
-        return "com.oculusdesktop.photos.transitions.circle";
+        return "org.orbylis.photos.transitions.circle";
     }
 
     public override unowned string get_name () {

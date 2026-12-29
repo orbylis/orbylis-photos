@@ -20,7 +20,7 @@
 
 public class ClockEffectDescriptor : Transitions.Descriptor {
     public override unowned string get_id () {
-        return "com.oculusdesktop.photos.transitions.clock";
+        return "org.orbylis.photos.transitions.clock";
     }
 
     public override unowned string get_name () {

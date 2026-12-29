@@ -1,5 +1,5 @@
 project(
-    'com.oculusdesktop.photos',
+    'org.orbylis.photos',
     'vala', 'c',
     version: '27.0',
     meson_version: '>=0.60.0'
@@ -97,7 +97,7 @@ add_project_arguments(['--vapidir', join_paths(meson.current_source_dir(), 'vapi
 #FIXME: Move the Resource files when we have the required GLib version
 global_gresource = gnome.compile_resources(
     'gresource_global',
-    'data/com.oculusdesktop.photos.gresource.xml',
+    'data/org.orbylis.photos.gresource.xml',
     source_dir: 'data'
 )
 

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Copyright 2015-2024 elementary, Inc. <contact@elementary.io> -->
 <component type="desktop">
-  <id>com.oculusdesktop.photos</id>
-  <launchable type="desktop-id">com.oculusdesktop.photos.desktop</launchable>
-  <translation type="gettext">com.oculusdesktop.photos</translation>
+  <id>org.orbylis.photos</id>
+  <launchable type="desktop-id">org.orbylis.photos.desktop</launchable>
+  <translation type="gettext">org.orbylis.photos</translation>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0+</project_license>
 
@@ -32,22 +32,22 @@
   </custom>
 
   <provides>
-    <binary>com.oculusdesktop.photos</binary>
+    <binary>org.orbylis.photos</binary>
   </provides>
 
-  <url type="bugtracker">https://github.com/oculus-desktop/os-image/issues</url>
-  <url type="help">https://oculusdesktop.com/help</url>
-  <url type="homepage">https://oculusdesktop.com/</url>
+  <url type="bugtracker">https://github.com/orbylis/issues/issues</url>
+  <url type="help">https://orbylis.org/help</url>
+  <url type="homepage">https://orbylis.org/</url>
 
-  <developer id="com.oculusdesktop">
-    <name>Oculus Desktop Project</name>
+  <developer id="org.orbylis">
+    <name>Orbylis Desktop Project</name>
   </developer>
-  <project_group>Oculus Desktop</project_group>
+  <project_group>Orbylis Desktop</project_group>
 
   <releases>
     <release version="27.0" date="2026-12-26" urgency="medium">
       <description translate="no">
-        <p>The first release of Oculus Photos.</p>
+        <p>The first release of Orbylis Photos.</p>
       </description>
     </release>
   </releases>

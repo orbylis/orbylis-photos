@@ -20,7 +20,7 @@
 
 public class SlideEffectDescriptor : Transitions.Descriptor {
     public override unowned string get_id () {
-        return "com.oculusdesktop.photos.transitions.slide";
+        return "org.orbylis.photos.transitions.slide";
     }
 
     public override unowned string get_name () {

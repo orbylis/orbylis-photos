@@ -4,7 +4,7 @@
     <child name="preferences" schema="io.elementary.photos.preferences" />
     <child name="video" schema="io.elementary.photos.video" />
     <child name="printing" schema="io.elementary.photos.printing" />
-    <child name="plugins" schema="io.elementary.photos.plugins" />
+    <child name="plugins" schema="org.orbylis.photos.plugins" />
 </schema>
 
 <schema id="io.elementary.photos.preferences" path="/io/elementary/photos/preferences/">
@@ -302,11 +302,11 @@
     </key>
 </schema>
 
-<schema id="io.elementary.photos.plugins" path="/io/elementary/photos/plugins/" >
-    <child name="enable-state" schema="io.elementary.photos.plugins.enable-state" />
+<schema id="org.orbylis.photos.plugins" path="/org/orbylis/photos/plugins/" >
+    <child name="enable-state" schema="org.orbylis.photos.plugins.enable-state" />
 </schema>
 
-<schema id="io.elementary.photos.plugins.enable-state" path="/io/elementary/photos/plugins/enable-state/" >
+<schema id="org.orbylis.photos.plugins.enable-state" path="/org/orbylis/photos/plugins/enable-state/" >
     <key name="publishing-yandex-fotki" type="b">
         <default>false</default>
         <summary>enable yandex publishing plugin</summary>

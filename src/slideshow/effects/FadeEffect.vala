@@ -20,7 +20,7 @@
 
 public class FadeEffectDescriptor : Transitions.Descriptor {
     public override unowned string get_id () {
-        return "com.oculusdesktop.photos.transitions.fade";
+        return "org.orbylis.photos.transitions.fade";
     }
 
     public override unowned string get_name () {

@@ -1,14 +1,14 @@
 /*
  * SPDX-License-Identifier: LGPL-2.1-or-later
- * SPDX-FileCopyrightText: 2026 Oculus Desktop Project
+ * SPDX-FileCopyrightText: 2026 Orbylis Desktop Project
  */
 
 // Run with GSETTINGS_BACKEND=memory and GSETTINGS_SCHEMA_DIR set to the compiled schemas
 namespace SettingsMigrationTest {
     private class Fixture {
         public GLib.Settings old_files = new GLib.Settings ("io.elementary.photos.preferences.files");
-        public GLib.Settings files = new GLib.Settings ("com.oculusdesktop.photos.preferences.files");
-        public GLib.Settings root = new GLib.Settings ("com.oculusdesktop.photos");
+        public GLib.Settings files = new GLib.Settings ("org.orbylis.photos.preferences.files");
+        public GLib.Settings root = new GLib.Settings ("org.orbylis.photos");
 
         public void reset () {
             old_files.reset ("import-dir");

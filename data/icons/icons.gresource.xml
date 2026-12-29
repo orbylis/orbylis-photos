@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
-  <gresource prefix="/com/oculusdesktop/photos/icons">
+  <gresource prefix="/org/orbylis/photos/icons">
     <file alias="drag-nub.svg" compressed="true"  preprocess="xml-stripblanks">drag-nub.svg</file>
     <file alias="edit-flag.svg" compressed="true" preprocess="xml-stripblanks">edit-flag.svg</file>
     <file alias="image-adjust.svg" compressed="true" preprocess="xml-stripblanks">image-adjust.svg</file>
@@ -18,7 +18,7 @@
     <file alias="scalable/categories/focal-length-symbolic.svg" compressed="true" preprocess="xml-stripblanks">focal-length-symbolic.svg</file>
     <file alias="scalable/categories/iso-symbolic.svg" compressed="true" preprocess="xml-stripblanks">iso-symbolic.svg</file>
   </gresource>
-  <gresource prefix="/com/oculusdesktop/photos/backgrounds">
+  <gresource prefix="/org/orbylis/photos/backgrounds">
     <file alias="noninterpretable-video.svg" compressed="true" preprocess="xml-stripblanks">noninterpretable-video.svg</file>
   </gresource>
 </gresources>

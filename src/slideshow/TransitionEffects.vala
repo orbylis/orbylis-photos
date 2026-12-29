@@ -270,7 +270,7 @@ public class TransitionClock {
 }
 
 public class NullTransitionDescriptor : Transitions.Descriptor {
-    public const string EFFECT_ID = "com.oculusdesktop.photos.transitions.null";
+    public const string EFFECT_ID = "org.orbylis.photos.transitions.null";
 
     public override unowned string get_id () {
         return EFFECT_ID;
@@ -312,7 +312,7 @@ public class NullEffect : Object, Transitions.Effect {
     }
 }
 public class RandomEffectDescriptor : Transitions.Descriptor {
-    public const string EFFECT_ID = "com.oculusdesktop.photos.transitions.random";
+    public const string EFFECT_ID = "org.orbylis.photos.transitions.random";
 
     public override unowned string get_id () {
         return EFFECT_ID;

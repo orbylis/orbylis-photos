@@ -20,7 +20,7 @@
 
 public class BlindsEffectDescriptor : Transitions.Descriptor {
     public override unowned string get_id () {
-        return "com.oculusdesktop.photos.transitions.blinds";
+        return "org.orbylis.photos.transitions.blinds";
     }
 
     public override unowned string get_name () {

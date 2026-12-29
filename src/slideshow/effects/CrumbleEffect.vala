@@ -20,7 +20,7 @@
 
 public class CrumbleEffectDescriptor : Transitions.Descriptor {
     public override unowned string get_id () {
-        return "com.oculusdesktop.photos.transitions.crumble";
+        return "org.orbylis.photos.transitions.crumble";
     }
 
     public override unowned string get_name () {
