@@ -167,6 +167,7 @@ public class LibraryWindow : AppWindow {
             width_request = 176
         };
         menu_popover_grid.append (menu_button (menu_popover, "CommonFileImport", _("_Import From Folder…")));
+        menu_popover_grid.append (menu_button (menu_popover, "CommonGoogleImport", _("Import From _Google Photos…")));
         menu_popover_grid.append (new Gtk.Separator (Gtk.Orientation.HORIZONTAL) {
             margin_top = 3,
             margin_bottom = 3
@@ -375,6 +376,8 @@ public class LibraryWindow : AppWindow {
 
         ActionEntry[] actions = new ActionEntry[0];
         actions += import;
+        ActionEntry google_import = { "CommonGoogleImport", null, null, null, null, on_google_import };
+        actions += google_import;
         actions += sort;
         actions += preferences;
         actions += jump_to_event;
@@ -647,6 +650,10 @@ public class LibraryWindow : AppWindow {
         FullscreenPhotoPage fs_photo = new FullscreenPhotoPage (collection, start, view);
 
         go_fullscreen (fs_photo);
+    }
+
+    private void on_google_import () {
+        new GooglePhotos.Import ().run.begin (this);
     }
 
     private void on_file_import () {

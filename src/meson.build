@@ -103,6 +103,12 @@ photos_files = files(
     'editing_tools/RedEyeTool.vala',
     'editing_tools/StraightenTool.vala',
 
+    'google/Account.vala',
+    'google/Api.vala',
+    'google/Import.vala',
+    'google/Upload.vala',
+    'google/UploadTable.vala',
+
     'events/Branch.vala',
     'events/EventDirectoryItem.vala',
 

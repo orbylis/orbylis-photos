@@ -12,6 +12,16 @@
 </schema>
 
 <schema id="org.orbylis.photos.preferences" path="/org/orbylis/photos/preferences/">
+    <key name="google-account" type="s">
+        <default>""</default>
+        <summary>The Google account Photos uses</summary>
+        <description>The address of the account in Online Accounts for Google Photos; empty until one is chosen</description>
+    </key>
+    <key name="google-backup" type="b">
+        <default>false</default>
+        <summary>Back up to Google Photos</summary>
+        <description>Whether the library is uploaded to Google Photos while Photos is open</description>
+    </key>
     <child name="ui" schema="org.orbylis.photos.preferences.ui" />
     <child name="slideshow" schema="org.orbylis.photos.preferences.slideshow" />
     <child name="window" schema="org.orbylis.photos.preferences.window" />

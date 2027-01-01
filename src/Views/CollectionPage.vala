@@ -175,6 +175,17 @@ public abstract class CollectionPage : MediaPage {
             export_action.bind_property ("sensitive", export_menu_item, "sensitive", BindingFlags.SYNC_CREATE);
             export_menu_item.activate.connect (() => export_action.activate ());
 
+            var google_menu_item = new MenuItem.with_mnemonic (_("Send to _Google Photos"));
+            export_action.bind_property ("sensitive", google_menu_item, "sensitive", BindingFlags.SYNC_CREATE);
+            google_menu_item.activate.connect (() => {
+                var sources = new Gee.ArrayList<MediaSource> ();
+                foreach (var view in get_view ().get_selected ()) {
+                    sources.add ((MediaSource) view.source);
+                }
+
+                GooglePhotos.send.begin (AppWindow.get_instance (), sources);
+            });
+
             var remove_menu_item = new MenuItem.with_mnemonic (Resources.REMOVE_FROM_LIBRARY_MENU);
             var remove_action = get_action ("RemoveFromLibrary");
             remove_action.bind_property ("sensitive", remove_menu_item, "sensitive", BindingFlags.SYNC_CREATE);
@@ -190,6 +201,7 @@ public abstract class CollectionPage : MediaPage {
             contractor_menu_item.submenu = contractor_submenu;
             contractor_submenu.add (print_menu_item);
             contractor_submenu.add (export_menu_item);
+            contractor_submenu.add (google_menu_item);
             contractor_submenu.add (wallpaper_menuitem);
             contractor_submenu.add (email_menuitem);
 

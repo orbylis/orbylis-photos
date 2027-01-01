@@ -19,7 +19,7 @@ test_env.set('GSETTINGS_SCHEMA_DIR', test_schema_dir)
 test_env.set('GSETTINGS_BACKEND', 'memory')
 test_env.set('TEST_DATA_DIR', meson.current_source_dir() / 'data')
 
-foreach suite : ['formats', 'import', 'library', 'settings-migration', 'ui']
+foreach suite : ['formats', 'google', 'import', 'library', 'settings-migration', 'ui']
     test(suite, photos_tests,
         args: ['-p', '/' + suite],
         env: test_env,

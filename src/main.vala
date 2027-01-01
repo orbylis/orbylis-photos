@@ -168,6 +168,7 @@ void library_exec (string[] mounts) {
 
 
     library_window.present ();
+    GooglePhotos.Backup.start ();
 
     WelcomeServiceEntry[] selected_import_entries = new WelcomeServiceEntry[0];
 

@@ -44,6 +44,8 @@ i18n = import('i18n')
 glib_dep = dependency('glib-2.0', version: '>=2.30.0')
 gio_unix_dep = dependency('gio-unix-2.0', version: '>=2.20')
 gee_dep = dependency('gee-0.8', version: '>=0.8.5')
+json_glib_dep = dependency('json-glib-1.0')
+soup_dep = dependency('libsoup-3.0')
 # gexiv2 adopts API versioning since 0.15.0
 gexiv2_dep = dependency('gexiv2-0.16', 'gexiv2', version: '>=0.12.2')
 geocode_glib_dep = dependency('geocode-glib-2.0', 'geocode-glib-1.0')
@@ -73,6 +75,8 @@ dependencies = [
     glib_dep,
     gio_unix_dep,
     gee_dep,
+    json_glib_dep,
+    soup_dep,
     gexiv2_dep,
     geocode_glib_dep,
     gstreamer_dep,
@@ -123,6 +127,7 @@ photos_tests = executable(
         'tests/LibraryTest.vala',
         'tests/UiTest.vala',
         'tests/Drive.vala',
+        'tests/GoogleTest.vala',
         'tests/SettingsMigrationTest.vala'
     ),
     photos_files,

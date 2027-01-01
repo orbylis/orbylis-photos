@@ -120,6 +120,24 @@ public class PreferencesDialog {
         library_grid.attach (default_raw_developer_label, 0, 6, 1, 1);
         library_grid.attach (default_raw_developer_combo, 1, 6, 1, 1);
 
+        var google_header = new Granite.HeaderLabel (_("Google Photos"));
+        var backup_switch = new Gtk.Switch ();
+        backup_switch.halign = Gtk.Align.START;
+        var backup_label = new Gtk.Label.with_mnemonic (_("_Back up my library:"));
+        backup_label.halign = Gtk.Align.END;
+        backup_label.mnemonic_widget = backup_switch;
+        var backup_note = new Gtk.Label (_("Originals are uploaded while Photos is open. Deleting here does not delete them there.")) {
+            wrap = true,
+            max_width_chars = 40,
+            xalign = 0
+        };
+        backup_note.add_css_class (Granite.CssClass.DIM);
+        library_grid.attach (google_header, 0, 7, 2, 1);
+        library_grid.attach (backup_label, 0, 8, 1, 1);
+        library_grid.attach (backup_switch, 1, 8, 1, 1);
+        library_grid.attach (backup_note, 0, 9, 2, 1);
+        setup_backup_switch (backup_switch);
+
         library_grid.hexpand = library_grid.vexpand = true;
         library_grid.margin_top = library_grid.margin_bottom = library_grid.margin_start = library_grid.margin_end = 6;
 
@@ -135,6 +153,41 @@ public class PreferencesDialog {
         file_settings.bind ("auto-import", auto_import_switch, "active", SettingsBindFlags.DEFAULT);
         file_settings.bind ("commit-metadata", commit_metadata_switch, "active", SettingsBindFlags.DEFAULT);
         file_settings.bind ("use-lowercase-filenames", lowercase_switch, "active", SettingsBindFlags.DEFAULT);
+    }
+
+    // On only once Google has agreed; turning it on asks
+    private void setup_backup_switch (Gtk.Switch backup_switch) {
+        var settings = new GLib.Settings (Config.PREFS_SCHEMA_NAME);
+        backup_switch.active = settings.get_boolean ("google-backup");
+        settings.changed["google-backup"].connect (() => {
+            backup_switch.active = settings.get_boolean ("google-backup");
+        });
+        backup_switch.notify["active"].connect (() => {
+            if (!backup_switch.active) {
+                settings.set_boolean ("google-backup", false);
+            } else if (!settings.get_boolean ("google-backup")) {
+                turn_on_backup.begin (backup_switch, settings);
+            }
+        });
+    }
+
+    private async void turn_on_backup (Gtk.Switch backup_switch, GLib.Settings settings) {
+        backup_switch.sensitive = false;
+        try {
+            var account = yield GooglePhotos.choose_account (dialog);
+            if (account != null) {
+                yield account.get_token (GooglePhotos.SCOPE_APPEND, null);
+                settings.set_string ("google-account", account.identity);
+                settings.set_boolean ("google-backup", true);
+            }
+        } catch (GLib.Error e) {
+            if (!GooglePhotos.Account.was_declined (e)) {
+                AppWindow.error_message (_("Could not turn on the backup"), GooglePhotos.Account.describe (e), dialog);
+            }
+        }
+
+        backup_switch.active = settings.get_boolean ("google-backup");
+        backup_switch.sensitive = true;
     }
 
     public static void show () {
